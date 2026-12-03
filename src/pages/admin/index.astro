@@ -15,6 +15,7 @@
       const text = (name: string, label: string, extra: object = {}) => ({ name, label, widget: 'string', ...extra });
       CMS.init({
         config: {
+          load_config_file: false,
           backend: { name: 'github', repo: 'Jquanttum/JQUANTTUM.COM', branch: 'main' },
           media_folder: 'public/uploads',
           public_folder: '/uploads',
