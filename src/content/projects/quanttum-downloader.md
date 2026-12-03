@@ -1,6 +1,6 @@
 ---
 title: Quanttum Downloader
-summary: An application for downloading videos from over 5000+links, including YouTube, Tiktok, Facebook
+summary: A media downloading application built around yt-dlp and FFmpeg, featuring desktop download management, queue scheduling, recovery, playlists, audio extraction and a companion Android application with phone-remote functionality.
 status: complete
 repo: github.com/QuanttumDownloader
 order: 1
