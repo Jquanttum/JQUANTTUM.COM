@@ -1,0 +1,23 @@
+---
+import { getCollection, render } from 'astro:content';
+import MainLayout from '../layouts/MainLayout.astro';
+const items = (await getCollection('milestones')).sort((a, b) => (b.data.year ?? 0) - (a.data.year ?? 0));
+const cat = (c: string) => c.replace('-', ' ');
+const rendered = await Promise.all(items.map(async (m) => ({ m, C: (await render(m)).Content })));
+---
+<MainLayout title="Milestones | Jerry Quanttum" description="Verified milestones: education, leadership and projects.">
+  <section class="grid gap-6 py-12 md:grid-cols-[3fr_8fr] md:gap-16">
+    <h1 class="label">Milestones</h1>
+    <div>
+      <p class="max-w-[62ch] text-ash">Only confirmed entries are listed. Taking part in something is not the same as being selected, qualifying or winning, and each entry says exactly what it is.</p>
+      <ul class="mt-6">
+        {rendered.map(({ m, C }) => (
+          <li class="grid gap-2 border-b border-rule py-5 last:border-0 md:grid-cols-[140px_1fr] md:gap-8">
+            <p class="label">{m.data.period ?? m.data.year ?? 'Date to be confirmed'}<br />{cat(m.data.category)}</p>
+            <div><h2 class="font-display text-[28px]">{m.data.title}</h2><div class="prose-lite"><C /></div></div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</MainLayout>

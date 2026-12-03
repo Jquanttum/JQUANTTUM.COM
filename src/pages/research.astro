@@ -1,0 +1,22 @@
+---
+import { getCollection } from 'astro:content';
+import MainLayout from '../layouts/MainLayout.astro';
+const items = (await getCollection('research')).sort((a, b) => a.data.order - b.data.order);
+const label: Record<string, string> = { interest: 'Interest', coursework: 'Coursework', proposal: 'Proposal', ongoing: 'Ongoing', completed: 'Completed', publication: 'Publication' };
+---
+<MainLayout title="Research | Jerry Quanttum" description="Forensic science interests and academic work.">
+  <section class="grid gap-6 py-12 md:grid-cols-[3fr_8fr] md:gap-16">
+    <h1 class="label">Research</h1>
+    <div>
+      <p class="max-w-[62ch] text-ash">Each entry is labelled with what it is: an interest, coursework, a proposal, ongoing or completed work, or a publication.</p>
+      <ul class="mt-6">
+        {items.map((r) => (
+          <li class="grid grid-cols-[1fr_auto] gap-4 border-b border-rule py-5 last:border-0">
+            <div><h2 class="font-display text-[28px]">{r.data.title}</h2><p class="mt-1 max-w-[62ch] text-ash">{r.data.summary}</p></div>
+            <span class="label text-signal">{label[r.data.type]}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</MainLayout>

@@ -1,0 +1,26 @@
+---
+import { getCollection, render } from 'astro:content';
+import MainLayout from '../../layouts/MainLayout.astro';
+import { profile } from '../../data/profile';
+export async function getStaticPaths() {
+  return (await getCollection('journal', (p) => !p.data.draft)).map((p) => ({ params: { id: p.id }, props: { p } }));
+}
+const { p } = Astro.props;
+const { Content } = await render(p);
+const minutes = Math.max(1, Math.round((p.body ?? '').split(/\s+/).filter(Boolean).length / 200));
+const url = new URL(`/journal/${p.id}`, Astro.site).toString();
+const jsonLd = {
+  '@context': 'https://schema.org', '@type': 'Article', headline: p.data.title, description: p.data.description,
+  datePublished: p.data.date.toISOString(), ...(p.data.updated && { dateModified: p.data.updated.toISOString() }),
+  author: { '@type': 'Person', name: profile.publicName, alternateName: profile.alternateName }, mainEntityOfPage: url,
+};
+---
+<MainLayout title={`${p.data.title} | Jerry Quanttum`} description={p.data.description} jsonLd={jsonLd} ogType="article">
+  <article class="py-12">
+    <p class="label"><a class="hover:text-signal" href="/journal">Journal</a> / {p.data.category}</p>
+    <h1 class="mt-4 max-w-[20ch] font-display text-5xl">{p.data.title}</h1>
+    <p class="label mt-4">{profile.publicName} · {p.data.date.toISOString().slice(0, 10)}{p.data.updated && <> · Updated {p.data.updated.toISOString().slice(0, 10)}</>} · {minutes} min read</p>
+    {p.data.tags.length > 0 && <p class="label mt-2">{p.data.tags.join(', ')}</p>}
+    <div class="prose-lite mt-8 border-t border-rule pt-4"><Content /></div>
+  </article>
+</MainLayout>

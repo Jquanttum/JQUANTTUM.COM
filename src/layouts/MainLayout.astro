@@ -1,14 +1,20 @@
 ---
 import '../styles/global.css';
+import '@fontsource/instrument-serif/400.css';
+import '@fontsource/ibm-plex-sans/400.css';
+import '@fontsource/ibm-plex-sans/500.css';
+import '@fontsource/ibm-plex-mono/400.css';
+import { socialLinks } from '../data/social-links';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { profile } from '../data/profile';
-interface Props { title?: string; description?: string }
-const { title = profile.publicName, description = `${profile.tagline} ${profile.intro}` } = Astro.props;
+interface Props { title?: string; description?: string; jsonLd?: object; ogType?: string }
+const { title = profile.publicName, description = `${profile.tagline} ${profile.intro}`, jsonLd, ogType = 'website' } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const person = {
   '@context': 'https://schema.org', '@type': 'Person',
   name: profile.publicName, alternateName: profile.alternateName, url: profile.siteUrl,
+  sameAs: socialLinks.map((l) => l.href).filter((h) => h.startsWith('http')),
 };
 ---
 <!doctype html>
@@ -22,12 +28,13 @@ const person = {
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:url" content={canonical} />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;500&family=Instrument+Serif&display=swap" rel="stylesheet" />
+    <meta property="og:image" content={new URL('/og-image.png', Astro.site)} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#111210" />
     <script type="application/ld+json" set:html={JSON.stringify(person)} />
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   </head>
   <body>
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:bg-graphite focus:p-3">Skip to content</a>

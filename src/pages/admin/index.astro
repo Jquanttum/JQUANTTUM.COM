@@ -32,12 +32,48 @@
               ],
             },
             {
+              name: 'milestones', label: 'Milestones', folder: 'src/content/milestones', create: true, extension: 'md', format: 'frontmatter',
+              fields: [
+                text('title', 'Title'),
+                { name: 'category', label: 'Category', widget: 'select', options: ['education', 'leadership', 'academic', 'professional-development', 'event', 'certification', 'competition', 'project', 'recognition'] },
+                { name: 'year', label: 'Year (leave empty if unknown)', widget: 'number', value_type: 'int', required: false },
+                text('period', 'Period, e.g. 2025 to 2026', { required: false }),
+                { name: 'body', label: 'Details (confirmed facts only)', widget: 'markdown', required: false },
+              ],
+            },
+            {
+              name: 'research', label: 'Research', folder: 'src/content/research', create: true, extension: 'md', format: 'frontmatter',
+              fields: [
+                text('title', 'Title'),
+                { name: 'type', label: 'What is it?', widget: 'select', options: ['interest', 'coursework', 'proposal', 'ongoing', 'completed', 'publication'] },
+                text('summary', 'Summary'),
+                { name: 'order', label: 'Order (1 = first)', widget: 'number', value_type: 'int', default: 100 },
+                { name: 'body', label: 'Notes', widget: 'markdown', required: false },
+              ],
+            },
+            {
+              name: 'journal', label: 'Journal', folder: 'src/content/journal', create: true, extension: 'md', format: 'frontmatter',
+              fields: [
+                text('title', 'Title'),
+                text('description', 'Short description (used in search results)'),
+                { name: 'date', label: 'Publication date', widget: 'datetime', time_format: false },
+                { name: 'updated', label: 'Last updated', widget: 'datetime', time_format: false, required: false },
+                text('category', 'Category', { default: 'Notes' }),
+                { name: 'tags', label: 'Tags', widget: 'list', required: false },
+                { name: 'draft', label: 'Draft (not published)', widget: 'boolean', default: true },
+                { name: 'body', label: 'Article', widget: 'markdown' },
+              ],
+            },
+            {
               name: 'site', label: 'Site',
               files: [
                 { name: 'about', label: 'About page', file: 'src/content/pages/about.md', fields: [text('title', 'Title'), { name: 'body', label: 'Content', widget: 'markdown' }] },
                 { name: 'profile', label: 'Name, tagline, affiliation', file: 'src/data/profile.json', fields: [
                   text('publicName', 'Public name'), text('alternateName', 'Also known as'), text('tagline', 'Tagline'),
                   text('intro', 'Intro sentence'), text('affiliation', 'Affiliation line'), text('siteUrl', 'Site URL'),
+                ] },
+                { name: 'now', label: 'Now (homepage)', file: 'src/data/now.json', fields: [
+                  text('building', 'Building'), text('learning', 'Learning'), text('focus', 'Current focus'), text('updated', 'Last updated', { required: false }),
                 ] },
                 { name: 'links', label: 'Links (leave a link empty to hide it)', file: 'src/data/links.json', fields: [
                   { name: 'links', label: 'Links', widget: 'list', fields: [text('label', 'Label'), text('href', 'URL', { required: false })] },

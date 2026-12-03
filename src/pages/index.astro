@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import MainLayout from '../layouts/MainLayout.astro';
 import { profile } from '../data/profile';
 import { socialLinks } from '../data/social-links';
+import now from '../data/now.json';
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
 const statusLabel = (s: string) => (s === 'unverified' ? 'Status to be verified' : s[0].toUpperCase() + s.slice(1));
 ---
@@ -35,8 +36,14 @@ const statusLabel = (s: string) => (s === 'unverified' ? 'Status to be verified'
     </ul>
   </section>
 
+  <section class="grid gap-6 border-b border-rule py-12 md:grid-cols-[3fr_4fr_4fr] md:gap-16">
+    <p class="label">02 / Now</p>
+    <div><p class="label mb-3">Building</p><p class="leading-relaxed">{now.building}</p></div>
+    <div><p class="label mb-3">Learning</p><p class="leading-relaxed">{now.learning}</p></div>
+  </section>
+
   <section id="contact" class="grid gap-6 py-12 md:grid-cols-[3fr_8fr] md:gap-16">
-    <p class="label">02 / Contact</p>
+    <p class="label">03 / Contact</p>
     <div>
       <h2 class="font-display text-[34px] md:text-[44px]">Collaboration, research, opportunities.</h2>
       <p class="mt-4 flex gap-4 text-ash">{socialLinks.map((l) => <a href={l.href} class="underline hover:text-signal">{l.label}</a>)}</p>

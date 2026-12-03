@@ -1,0 +1,16 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import { socialLinks } from '../data/social-links';
+---
+<MainLayout title="Contact | Jerry Quanttum" description="How to get in touch with Jerry Quanttum.">
+  <section class="grid gap-6 py-12 md:grid-cols-[3fr_8fr] md:gap-16">
+    <p class="label">Contact</p>
+    <div>
+      <h1 class="font-display text-[34px] md:text-5xl">Collaboration, research, opportunities.</h1>
+      <p class="mt-4 max-w-[62ch] text-ash">The best way to reach me is through one of these.</p>
+      <ul class="mt-6 flex flex-col gap-3">
+        {socialLinks.map((l) => <li><a class="underline hover:text-signal" href={l.href}>{l.label}</a></li>)}
+      </ul>
+    </div>
+  </section>
+</MainLayout>

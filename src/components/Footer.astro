@@ -4,5 +4,5 @@ import { socialLinks } from '../data/social-links';
 ---
 <footer class="label mx-auto flex max-w-[1280px] flex-wrap justify-between gap-4 border-t border-rule px-5 py-6 md:px-16">
   <span>{profile.publicName} ({profile.alternateName})</span>
-  <span class="flex gap-4">{socialLinks.map((l) => <a href={l.href} class="hover:text-signal">{l.label}</a>)}<span>QUANTTUM</span></span>
+  <span class="flex gap-4">{socialLinks.map((l) => <a href={l.href} class="py-2 hover:text-signal">{l.label}</a>)}<span>QUANTTUM</span></span>
 </footer>
