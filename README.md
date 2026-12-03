@@ -1,28 +1,47 @@
 # JQUANTTUM.COM
 
-Personal website of Jerry Quanttum (Jerry Dela). Astro (static) + TypeScript + Tailwind CSS, hosted on Cloudflare Workers.
+Personal website of Jerry Quanttum (also known as Jerry Dela). Static site built with Astro, TypeScript and Tailwind CSS, hosted on Cloudflare Workers.
 
-- Worker name: `jerry` -> https://jerry.quanttum3.workers.dev (live only after the first successful deploy)
-- Status: Phase 2 scaffold. Homepage only; other pages are not built yet.
+- Live address: https://jerry.quanttum3.workers.dev
+- Repository: https://github.com/Jquanttum/JQUANTTUM.COM
+- Worker name: `jerry` (must match `name` in `wrangler.jsonc`)
 
-## Develop
+## Commands
 
 ```bash
-npm install
-npm run dev        # local server, http://localhost:4321
+npm install        # first time, and after dependency changes
+npm run dev        # local server at http://localhost:4321 (Ctrl+C to stop)
 npm run build      # production build into dist/
 npm run preview    # build, then serve with Wrangler
 ```
 
-## Deploy (Cloudflare Workers Builds, connected to this repo)
-
-- Production branch: `main`
-- Build command: `npx astro build`
-- Deploy command: `npx wrangler deploy`
+If `npm run build` fails, nothing deploys. Read the error, fix it, and build again before pushing.
 
 ## Where things live
 
-- `src/data/social-links.ts`: every link on the site (add LinkedIn, email here)
-- `src/data/profile.ts`: name, tagline, affiliation
-- `src/content/projects/*.md`: one file per project; `status` is set by hand
-- `src/styles/global.css`: design tokens (colours, fonts)
+| What | Where |
+|---|---|
+| Name, tagline, affiliation | `src/data/profile.json` |
+| Links (GitHub, LinkedIn, email) | `src/data/links.json` (empty URL = hidden) |
+| Homepage "Now" block | `src/data/now.json` |
+| About page text | `src/content/pages/about.md` |
+| Projects (status, repo link, case study) | `src/content/projects/*.md` |
+| Milestones | `src/content/milestones/*.md` |
+| Research | `src/content/research/*.md` |
+| Journal articles | `src/content/journal/*.md` |
+| Colours and fonts | `src/styles/global.css` |
+| Page templates | `src/pages/`, `src/layouts/`, `src/components/` |
+| Editor (admin) | `src/pages/admin/index.astro`, served at `/admin` |
+
+All content can be edited at `/admin` or directly in these files. Saving in `/admin` commits to `main`, and Cloudflare rebuilds.
+
+## Content rules
+
+Accuracy comes before appearance. Do not publish a qualification, award, date, role or project status you cannot confirm. Project `status` is set by hand. Research entries must say what they are (interest, coursework, proposal, ongoing, completed, publication).
+
+## Documents
+
+- `CLOUDFLARE_SETUP.md`: connecting this repo to Cloudflare
+- `DEPLOYMENT.md`: build, deploy and troubleshooting
+- `LAUNCH_CHECKLIST.md`: what to verify before calling the site launched
+- `MAINTENANCE.md`: tokens, updates and future changes
