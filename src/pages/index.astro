@@ -1,0 +1,45 @@
+---
+import { getCollection } from 'astro:content';
+import MainLayout from '../layouts/MainLayout.astro';
+import { profile } from '../data/profile';
+import { socialLinks } from '../data/social-links';
+const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
+const statusLabel = (s: string) => (s === 'unverified' ? 'Status to be verified' : s[0].toUpperCase() + s.slice(1));
+---
+<MainLayout>
+  <section class="grid gap-10 border-b border-rule py-12 md:grid-cols-[7fr_4fr] md:gap-16 md:py-[72px]">
+    <div>
+      <p class="label mb-5">Also known as {profile.alternateName}</p>
+      <h1 class="font-display text-[56px] leading-none md:text-[84px]">{profile.publicName}</h1>
+      <p class="mt-7 max-w-[560px] text-lg leading-relaxed md:text-xl">{profile.tagline} {profile.intro}</p>
+      <p class="mt-4 max-w-[560px] leading-relaxed text-ash">{profile.affiliation}</p>
+    </div>
+    <figure>
+      <div class="label flex h-[220px] items-center justify-center border border-rule bg-graphite md:h-[360px]">[Portrait placeholder]</div>
+      <figcaption class="label mt-2">Fig. 1 — Portrait, to be supplied</figcaption>
+    </figure>
+  </section>
+
+  <section id="projects" class="grid gap-6 border-b border-rule py-12 md:grid-cols-[3fr_8fr] md:gap-16">
+    <p class="label">01 / Selected projects</p>
+    <ul>
+      {projects.map((p) => (
+        <li class="grid grid-cols-[1fr_auto] gap-4 border-b border-rule py-4 last:border-0">
+          <div>
+            <h2 class="font-display text-[28px] md:text-[32px]">{p.data.title}</h2>
+            <p class="mt-1 leading-normal text-ash">{p.data.summary}</p>
+          </div>
+          <span class="label text-signal">{statusLabel(p.data.status)}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section id="contact" class="grid gap-6 py-12 md:grid-cols-[3fr_8fr] md:gap-16">
+    <p class="label">02 / Contact</p>
+    <div>
+      <h2 class="font-display text-[34px] md:text-[44px]">Collaboration, research, opportunities.</h2>
+      <p class="mt-4 text-ash">{socialLinks.map((l) => <a href={l.href} class="underline hover:text-signal">{l.label}</a>)}</p>
+    </div>
+  </section>
+</MainLayout>

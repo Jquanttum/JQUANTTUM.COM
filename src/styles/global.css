@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #111210;
+  --color-graphite: #1b1c19;
+  --color-warm: #e9e7df;
+  --color-ash: #96958d;
+  --color-signal: #c46a43;
+  --color-olive: #777d65;
+  --color-rule: #2c2d29;
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+html { background: var(--color-ink); color: var(--color-warm); font-family: var(--font-sans); scroll-padding-top: 5rem; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--color-signal); outline-offset: 3px; }
+.label { font-family: var(--font-mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--color-ash); }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

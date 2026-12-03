@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jerry.quanttum3.workers.dev/sitemap-index.xml
