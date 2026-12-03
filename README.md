@@ -41,6 +41,10 @@ Accuracy comes before appearance. Do not publish a qualification, award, date, r
 
 ## Documents
 
+- `MASTER_BRIEF.md`: vision, rules, and where the build differs from the original brief
+- `DESIGN_SYSTEM.md`, `ART_DIRECTION.md`: colours, type, layout, imagery
+- `HOMEPAGE_SPEC.md`, `SITE_ARCHITECTURE.md`: pages, content collections, structure
+- `CONTENT_PLAN.md`: what is confirmed and what is still needed
 - `CLOUDFLARE_SETUP.md`: connecting this repo to Cloudflare
 - `DEPLOYMENT.md`: build, deploy and troubleshooting
 - `LAUNCH_CHECKLIST.md`: what to verify before calling the site launched

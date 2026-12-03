@@ -32,5 +32,7 @@ The site is deployed and working. It is not launched until the items below are d
 
 ## Not done yet (from the original brief)
 
-- Pages and documents not built: Milestones detail pages, a Research archive, structured data beyond Person and Article, MASTER_BRIEF, DESIGN_SYSTEM, ART_DIRECTION, HOMEPAGE_SPEC, SITE_ARCHITECTURE, CONTENT_PLAN
+- Selected milestones, recent writing and research interests on the homepage (only once there is real content)
+- Dedicated Milestones detail pages and a Research archive
+- Structured data beyond Person and Article
 - Custom domain (deferred on purpose)
