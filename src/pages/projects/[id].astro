@@ -1,0 +1,32 @@
+---
+import { getCollection, render } from 'astro:content';
+import MainLayout from '../../layouts/MainLayout.astro';
+export async function getStaticPaths() {
+  return (await getCollection('projects')).map((p) => ({ params: { id: p.id }, props: { p } }));
+}
+const { p } = Astro.props;
+const { Content } = await render(p);
+const label = p.data.status === 'unverified' ? 'Status to be verified' : p.data.status[0].toUpperCase() + p.data.status.slice(1);
+// Optional: facts from the public GitHub repo at build time. Skipped silently on any failure.
+let gh: { description?: string; language?: string; pushed_at?: string } | null = null;
+const m = p.data.repo?.match(/github\.com\/([^/]+)\/([^/.]+)/);
+if (m) {
+  try {
+    const r = await fetch(`https://api.github.com/repos/${m[1]}/${m[2]}`);
+    if (r.ok) gh = await r.json();
+  } catch {}
+}
+---
+<MainLayout title={`${p.data.title} | Jerry Quanttum`} description={p.data.summary}>
+  <section class="py-12">
+    <p class="label"><a class="hover:text-signal" href="/projects">Projects</a> / {label}</p>
+    <h1 class="mt-4 font-display text-5xl">{p.data.title}</h1>
+    <p class="mt-4 max-w-[62ch] text-lg text-ash">{p.data.summary}</p>
+    {p.data.repo && (
+      <p class="label mt-4"><a class="underline hover:text-signal" href={p.data.repo}>Repository</a>
+        {gh?.language && <> · {gh.language}</>}
+        {gh?.pushed_at && <> · Last push {gh.pushed_at.slice(0, 10)}</>}</p>
+    )}
+    <div class="prose-lite mt-8 border-t border-rule pt-4"><Content /></div>
+  </section>
+</MainLayout>

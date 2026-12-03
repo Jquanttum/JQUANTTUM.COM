@@ -1,0 +1,22 @@
+---
+import { getCollection } from 'astro:content';
+import MainLayout from '../../layouts/MainLayout.astro';
+const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
+const statusLabel = (s: string) => (s === 'unverified' ? 'Status to be verified' : s[0].toUpperCase() + s.slice(1));
+---
+<MainLayout title="Projects | Jerry Quanttum">
+  <section class="grid gap-6 py-12 md:grid-cols-[3fr_8fr] md:gap-16">
+    <p class="label">Projects</p>
+    <ul>
+      {projects.map((p) => (
+        <li class="grid grid-cols-[1fr_auto] gap-4 border-b border-rule py-4 last:border-0">
+          <div>
+            <h2 class="font-display text-[28px] md:text-[32px]"><a class="hover:text-signal" href={`/projects/${p.id}`}>{p.data.title}</a></h2>
+            <p class="mt-1 text-ash">{p.data.summary}</p>
+          </div>
+          <span class="label text-signal">{statusLabel(p.data.status)}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+</MainLayout>

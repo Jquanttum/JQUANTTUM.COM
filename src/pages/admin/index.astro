@@ -1,0 +1,51 @@
+---
+// Content editor. Sign in with a GitHub token that has write access to this repo.
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Content Manager</title>
+  </head>
+  <body>
+    <script>
+      import CMS from '@sveltia/cms';
+      const text = (name: string, label: string, extra: object = {}) => ({ name, label, widget: 'string', ...extra });
+      CMS.init({
+        config: {
+          backend: { name: 'github', repo: 'Jquanttum/JQUANTTUM.COM', branch: 'main' },
+          media_folder: 'public/uploads',
+          public_folder: '/uploads',
+          collections: [
+            {
+              name: 'projects', label: 'Projects', folder: 'src/content/projects', create: true, extension: 'md', format: 'frontmatter',
+              fields: [
+                text('title', 'Title'),
+                text('summary', 'Short summary'),
+                { name: 'status', label: 'Status', widget: 'select', options: ['unverified', 'concept', 'planning', 'active', 'tested', 'complete'] },
+                text('repo', 'GitHub repository URL', { required: false }),
+                { name: 'order', label: 'Order on the site (1 = first)', widget: 'number', value_type: 'int', default: 100 },
+                { name: 'body', label: 'Case study', widget: 'markdown' },
+              ],
+            },
+            {
+              name: 'site', label: 'Site',
+              files: [
+                { name: 'about', label: 'About page', file: 'src/content/pages/about.md', fields: [text('title', 'Title'), { name: 'body', label: 'Content', widget: 'markdown' }] },
+                { name: 'profile', label: 'Name, tagline, affiliation', file: 'src/data/profile.json', fields: [
+                  text('publicName', 'Public name'), text('alternateName', 'Also known as'), text('tagline', 'Tagline'),
+                  text('intro', 'Intro sentence'), text('affiliation', 'Affiliation line'), text('siteUrl', 'Site URL'),
+                ] },
+                { name: 'links', label: 'Links (leave a link empty to hide it)', file: 'src/data/links.json', fields: [
+                  { name: 'links', label: 'Links', widget: 'list', fields: [text('label', 'Label'), text('href', 'URL', { required: false })] },
+                ] },
+              ],
+            },
+          ],
+        },
+      });
+    </script>
+  </body>
+</html>

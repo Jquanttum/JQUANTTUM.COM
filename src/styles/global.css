@@ -17,3 +17,8 @@ html { background: var(--color-ink); color: var(--color-warm); font-family: var(
 a:focus-visible, button:focus-visible { outline: 2px solid var(--color-signal); outline-offset: 3px; }
 .label { font-family: var(--font-mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--color-ash); }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+.prose-lite h2 { font-family: var(--font-display); font-size: 1.75rem; margin: 2rem 0 .5rem; }
+.prose-lite p, .prose-lite li { line-height: 1.7; margin: .5rem 0; max-width: 62ch; }
+.prose-lite ul { list-style: disc; padding-left: 1.25rem; }
+.prose-lite a { text-decoration: underline; }

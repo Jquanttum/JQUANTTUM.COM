@@ -5,6 +5,6 @@ import tailwindcss from '@tailwindcss/vite';
 // Update `site` when a custom domain is added.
 export default defineConfig({
   site: 'https://jerry.quanttum3.workers.dev',
-  integrations: [sitemap()],
+  integrations: [sitemap({ filter: (page) => !page.includes('/admin') })],
   vite: { plugins: [tailwindcss()] },
 });

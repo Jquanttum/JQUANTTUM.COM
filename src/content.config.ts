@@ -9,9 +9,14 @@ const projects = defineCollection({
     summary: z.string(),
     // Set by hand. GitHub cannot say whether a feature works.
     status: z.enum(['unverified', 'concept', 'planning', 'active', 'tested', 'complete']),
-    repo: z.string().url().optional(),
+    repo: z.string().url().optional().or(z.literal('')),
     order: z.number().default(100),
   }),
 });
 
-export const collections = { projects };
+const pages = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/pages' }),
+  schema: z.object({ title: z.string() }),
+});
+
+export const collections = { projects, pages };

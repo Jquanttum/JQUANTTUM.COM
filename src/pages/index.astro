@@ -26,7 +26,7 @@ const statusLabel = (s: string) => (s === 'unverified' ? 'Status to be verified'
       {projects.map((p) => (
         <li class="grid grid-cols-[1fr_auto] gap-4 border-b border-rule py-4 last:border-0">
           <div>
-            <h2 class="font-display text-[28px] md:text-[32px]">{p.data.title}</h2>
+            <h2 class="font-display text-[28px] md:text-[32px]"><a class="hover:text-signal" href={`/projects/${p.id}`}>{p.data.title}</a></h2>
             <p class="mt-1 leading-normal text-ash">{p.data.summary}</p>
           </div>
           <span class="label text-signal">{statusLabel(p.data.status)}</span>
@@ -39,7 +39,7 @@ const statusLabel = (s: string) => (s === 'unverified' ? 'Status to be verified'
     <p class="label">02 / Contact</p>
     <div>
       <h2 class="font-display text-[34px] md:text-[44px]">Collaboration, research, opportunities.</h2>
-      <p class="mt-4 text-ash">{socialLinks.map((l) => <a href={l.href} class="underline hover:text-signal">{l.label}</a>)}</p>
+      <p class="mt-4 flex gap-4 text-ash">{socialLinks.map((l) => <a href={l.href} class="underline hover:text-signal">{l.label}</a>)}</p>
     </div>
   </section>
 </MainLayout>

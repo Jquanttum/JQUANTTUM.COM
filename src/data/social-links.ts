@@ -1,4 +1,3 @@
-// Single source for every link on the site. Add LinkedIn, email, etc. here later.
-export const socialLinks = [
-  { label: 'GitHub', href: 'https://github.com/Jquanttum' },
-];
+import data from './links.json';
+// Entries with an empty href are hidden until you fill them in (edit at /admin).
+export const socialLinks = data.links.filter((l) => l.href.trim() !== '');
