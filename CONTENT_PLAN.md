@@ -20,7 +20,7 @@ What may be published, what is confirmed, and what is still needed. Everything n
 | InspeQtor | Working prototype | README, with test numbers reported but not re-run |
 | downlinQ | Core implementation | README: phases 1 to 3b done, end-to-end tests not run |
 | PDF2LLM | Early development | README describes a starter |
-| Pocket Arcade | Released | README: ten games in one HTML file; owner reports it essentially complete and live on Vercel (link to be added) |
+| Pocket Arcade | Released | README: ten games in one HTML file; owner reports it essentially complete; live demo on Vercel (loads, games not played by Claude) |
 | QlassIN | Planned | Evolved direction of QATTEND 2.0; architecture and planning stage; no repository |
 | ForensiQs | Concept | No implementation |
 | Q-CHESS | Dropped | Repository holds only a README heading |

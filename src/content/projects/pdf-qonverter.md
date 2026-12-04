@@ -5,6 +5,7 @@ status: working-prototype
 tier: featured
 stack: [JavaScript, pdf.js, pdf-lib, Python launcher]
 repo: https://github.com/Jquanttum/PDFQonverter
+demo: https://pdfqonverter.vercel.app
 order: 3
 ---
 ## Problem and motivation

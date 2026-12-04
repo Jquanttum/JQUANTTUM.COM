@@ -5,6 +5,7 @@ status: core-implementation
 tier: featured
 stack: [TypeScript, React, Vite, Django REST Framework, Python, IndexedDB, PWA]
 repo: https://github.com/Jquanttum/downlinQ
+demo: https://downlinq.vercel.app
 order: 5
 ---
 ## Problem and motivation
@@ -27,7 +28,7 @@ As reported in the README: 12 resolver tests, 51 backend tests and 30 frontend t
 
 - Paywalled links resolve but are expected to report that authentication is required.
 - The rate limiter keeps counts per worker and would need a shared cache in production.
-- No deployed instance is linked here, and its deployment status has not been verified.
+- A hosted copy of the frontend is linked as the live demo. Whether the verification backend is deployed alongside it, and whether the full flow works there, has not been verified.
 
 ## Current state
 
