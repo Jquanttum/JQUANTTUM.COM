@@ -43,7 +43,7 @@ Astro (static), TypeScript, Tailwind CSS v4 with custom tokens, Markdown content
 
 | Topic | Original brief | As built | Reason |
 |---|---|---|---|
-| Public name | Jerry Dela, known as Jerry Quanttum | Jerry Quanttum as masthead; legal name only in the footer and structured data | Owner direction, updated 2026-12-04 |
+| Public name | Jerry Dela, known as Jerry Quanttum | Jerry Quanttum as masthead; legal name only on the About page and in structured data | Owner direction, updated 2026-12-04 |
 | FOSSAG-UDS role | not specified | Vice-President | Owner's correction |
 | Repository | `jerry-quanttum-website` | `Jquanttum/JQUANTTUM.COM` | Owner created this repo |
 | Fonts | Google-hosted style | Self-hosted via `@fontsource` | Speed and visitor privacy |
@@ -61,7 +61,7 @@ Custom domain, contact form, analytics, search, extra languages, media section. 
 
 ## Decisions of 2026-12-04 (owner's direction)
 
-- **Identity:** the public name is Jerry Quanttum. The legal name, Jerry Dela, stays only in the background (footer line and structured data) so the brand leads.
+- **Identity:** the public name is Jerry Quanttum. The legal name, Jerry Dela, stays only in the background (a note on the About page and the structured data) so the brand leads. The footer line was removed on 2026-12-04.
 - **Headline:** "Technology Innovator · Software Developer · Forensic Science Student", used exactly.
 - **Palette:** charcoal and teal: `#101319` background, `#191F28` surface, `#E9EDF2` text, `#AAB4C3` secondary, `#65D6C0` accent. The earlier warm palette with an orange accent is retired.
 - **Portrait:** replaced by the JQ. monogram. No generated portrait.

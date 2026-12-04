@@ -1,7 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import MainLayout from '../layouts/MainLayout.astro';
-const items = (await getCollection('milestones')).sort((a, b) => (b.data.year ?? 0) - (a.data.year ?? 0));
+const items = (await getCollection('milestones')).sort((a, b) => (b.data.start ?? `${b.data.year ?? 0}`).localeCompare(a.data.start ?? `${a.data.year ?? 0}`));
 const cat = (c: string) => c.replace('-', ' ');
 const rendered = await Promise.all(items.map(async (m) => ({ m, C: (await render(m)).Content })));
 ---
@@ -13,7 +13,7 @@ const rendered = await Promise.all(items.map(async (m) => ({ m, C: (await render
       <ul class="mt-6">
         {rendered.map(({ m, C }) => (
           <li class="grid gap-2 border-b border-rule py-5 last:border-0 md:grid-cols-[140px_1fr] md:gap-8">
-            <p class="label">{m.data.period ?? m.data.year ?? 'Date to be confirmed'}<br />{cat(m.data.category)}</p>
+            <p class="label">{m.data.period ?? m.data.year ?? (m.data.current ? 'In progress' : 'Date to be confirmed')}<br />{cat(m.data.category)}{m.data.current && <><br /><span class="text-accent">Current</span></>}</p>
             <div><h2 class="font-display text-[28px]">{m.data.title}</h2><div class="prose-lite"><C /></div></div>
           </li>
         ))}

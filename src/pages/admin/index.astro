@@ -40,7 +40,9 @@
                 text('title', 'Title'),
                 { name: 'category', label: 'Category', widget: 'select', options: ['education', 'leadership', 'academic', 'professional-development', 'event', 'certification', 'competition', 'project', 'recognition'] },
                 { name: 'year', label: 'Year (leave empty if unknown)', widget: 'number', value_type: 'int', required: false },
-                text('period', 'Period, e.g. 2025 to 2026', { required: false }),
+                text('period', 'Period, e.g. June 2025 to April 2026', { required: false }),
+                text('start', 'Start (YYYY-MM, used for ordering)', { required: false }),
+                { name: 'current', label: 'Current (still ongoing)', widget: 'boolean', default: false },
                 { name: 'body', label: 'Details (confirmed facts only)', widget: 'markdown', required: false },
               ],
             },
@@ -72,7 +74,7 @@
               files: [
                 { name: 'about', label: 'About page', file: 'src/content/pages/about.md', fields: [text('title', 'Title'), { name: 'body', label: 'Content', widget: 'markdown' }] },
                 { name: 'profile', label: 'Name, tagline, affiliation', file: 'src/data/profile.json', fields: [
-                  text('publicName', 'Public name'), text('alternateName', 'Legal name (shown only in the footer and search data)'), text('headline', 'Headline'), text('tagline', 'Tagline'),
+                  text('publicName', 'Public name'), text('alternateName', 'Legal name (used in search data only)'), text('headline', 'Headline'), text('tagline', 'Tagline'),
                   text('intro', 'Intro sentence'), text('affiliation', 'Affiliation line'), text('siteUrl', 'Site URL'),
                 ] },
                 { name: 'now', label: 'Now (homepage)', file: 'src/data/now.json', fields: [

@@ -14,7 +14,7 @@ A carefully maintained professional publication, not a template portfolio. It sh
 
 - Masthead: "Jerry Quanttum" in Instrument Serif. Headline in mono beneath it, exactly: "Technology Innovator · Software Developer · Forensic Science Student".
 - Mark: the "JQ." monogram, a dark tile with a serif JQ and a teal full stop. It stands in for a portrait. Do not use an AI-generated portrait.
-- The legal name (Jerry Dela) stays in the background only: a small footer line and the structured data. It is never in the hero, headline, titles or social preview image.
+- The legal name (Jerry Dela) stays in the background only: a closing note on the About page and the structured data. It is never in the hero, headline, footer, titles or social preview image.
 - QUANTTUM appears only in the footer (small mono) and on project pages.
 - Favicon: the JQ. monogram on the dark background.
 - Social preview: type-only card with the monogram, name and headline.

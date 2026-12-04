@@ -1,15 +1,24 @@
 ---
 title: About
 ---
+I'm Jerry Quanttum, a technology innovator, software developer and Forensic Science student at the University for Development Studies (UDS), Ghana.
 
-I am a technology enthusiast, aspiring innovator and Forensic Science student at the University for Development Studies (UDS), Ghana.
+## Software and technology
 
-My interests lie at the intersection of artificial intelligence, software engineering, scientific research and forensic science. I am particularly interested in developing practical technology solutions that address real-world challenges.
+I build software under the Quanttum name. Quanttum AI is an offline-first personal assistant for Windows that keeps its memory and files on the user's own PC. Quanttum Downloader is a media downloader with Windows and Android apps. PDF Qonverter and InspeQtor are offline tools for examining PDF, Office and JPEG files, and downlinQ resolves complicated document links to the real file address. Together they reflect my interest in artificial intelligence, desktop software, document examination and practical engineering. Each project page says how far it has actually got.
 
-Through independent software development, academic research and collaborative initiatives, I continue to explore how emerging technologies can improve accessibility, efficiency, scientific investigation and everyday experiences.
+## Forensic science and research
 
-I am the founder of the Quanttum technology project ecosystem, where I explore ideas spanning AI-powered applications, educational technology, productivity tools and software engineering.
+Forensic science is my academic field, and it shapes how I build: what a tool can show, what it cannot prove, and how its findings should be recorded. I am interested in how software engineering, artificial intelligence and computational methods can support scientific investigation and evidence examination. My examination tools are experimental prototypes. They produce leads for closer examination, not validated or accredited forensic results.
 
-Beyond technology, I value leadership, continuous learning, critical thinking and the responsible application of scientific knowledge.
+## Leadership at UDS
 
-My long-term ambition is to contribute meaningfully to technological innovation and scientific advancement, particularly through solutions that have practical relevance to Africa and the wider world.
+I am Vice-President of FoSSAG-UDS, the Forensic Science Student Association of Ghana at UDS, a role I have held since April 2026. I was its Organising Secretary from June 2025 to April 2026. I have also been a Course Representative at UDS since January 2023.
+
+## Direction
+
+I want to contribute to technological innovation and scientific advancement, with an interest in solutions that matter for Africa and the wider world.
+
+## A note on names
+
+Jerry Quanttum is the professional identity under which I do this work. Jerry Dela is my legal name.

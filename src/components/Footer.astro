@@ -7,5 +7,4 @@ import { socialLinks } from '../data/social-links';
     <span>{profile.publicName}</span>
     <span class="flex flex-wrap gap-x-4">{socialLinks.map((l) => <a href={l.href} class="py-2 hover:text-accent">{l.label}</a>)}<span class="py-2">QUANTTUM</span></span>
   </div>
-  <p class="mt-2 text-xs text-ash/80">Legal name: {profile.alternateName}</p>
 </footer>

@@ -1,5 +1,9 @@
 ---
-title: Vice-President, FOSSAG-UDS
+title: Vice-President, FoSSAG-UDS
 category: leadership
+period: April 2026 to present
+start: "2026-04"
+year: 2026
+current: true
 ---
-[PLACEHOLDER: add the term dates and what the role involves.]
+Vice-President of the Forensic Science Student Association of Ghana, UDS chapter.

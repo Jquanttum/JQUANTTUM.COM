@@ -4,7 +4,7 @@ What may be published, what is confirmed, and what is still needed. Everything n
 
 ## Confirmed facts (usable now)
 
-- Public name: Jerry Quanttum. Legal name Jerry Dela appears only in the footer and structured data
+- Public name: Jerry Quanttum. Legal name Jerry Dela appears only on the About page and in structured data
 - Level 400 Forensic Science student, University for Development Studies, Ghana
 - Vice-President of FOSSAG-UDS (the Forensic Science Student Association of Ghana, UDS chapter)
 - GitHub profile: https://github.com/Jquanttum
@@ -20,8 +20,8 @@ What may be published, what is confirmed, and what is still needed. Everything n
 | InspeQtor | Working prototype | README, with test numbers reported but not re-run |
 | downlinQ | Core implementation | README: phases 1 to 3b done, end-to-end tests not run |
 | PDF2LLM | Early development | README describes a starter |
-| Pocket Arcade | To be verified | README: ten games in one HTML file; not checked |
-| QlassIN | To be verified | Details still needed from the owner |
+| Pocket Arcade | Released | README: ten games in one HTML file; owner reports it essentially complete and live on Vercel (link to be added) |
+| QlassIN | Planned | Evolved direction of QATTEND 2.0; architecture and planning stage; no repository |
 | ForensiQs | Concept | No implementation |
 | Q-CHESS | Dropped | Repository holds only a README heading |
 

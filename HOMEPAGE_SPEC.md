@@ -12,10 +12,10 @@ File: `src/pages/index.astro`. This describes the page as built.
    - Actions: "Explore Projects" (primary, teal outline) and "About Me"
    - JQ. monogram on the right (200px desktop, 96px mobile)
 3. **01 / Featured work**: the featured projects, sorted by `order`, each with technologies and a status label. Each row: title (links to the project page), summary, status label. Status shows "Status to be verified" until set.
-4. **02 / Now**: "Building" and "Learning" from `src/data/now.json` (placeholders until edited).
+4. **02 / Now**: "Building", "Learning" and "Focus" from `src/data/now.json`, with its last-updated date.
 5. **03 / About** (affiliation and a link to the About page)
 6. **04 / Contact**: statement and visible links from `links.json`. Links with an empty URL are hidden.
-7. **Footer**: name, links, QUANTTUM mark, and a small "Legal name" line.
+7. **Footer**: name, links and the QUANTTUM mark. No legal-name line.
 
 ## Layout
 

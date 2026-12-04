@@ -1,10 +1,10 @@
 ---
 title: Pocket Arcade
 summary: "Ten retro games in a single offline HTML file: Tic-Tac-Toe, Snake, Tetris, Dino Run, Pong, Breakout, 2048, Minesweeper, Flappy and Pac-Man."
-status: unverified
+status: released
 tier: secondary
 stack: [HTML, CSS, JavaScript]
 repo: https://github.com/Jquanttum/pocket-arcade
 order: 7
 ---
-According to the README, it runs by opening `index.html` in a modern browser, with no install and no internet, and saves high scores in the browser. The games have not been checked for this page, so its maturity label is still to be confirmed.
+A small collection of ten retro games that runs offline from a single HTML file. According to the README, you open `index.html` in a modern browser with no install and no internet, and high scores are saved in the browser. The project is described by its owner as essentially complete.

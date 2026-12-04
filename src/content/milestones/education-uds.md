@@ -1,5 +1,6 @@
 ---
-title: Level 400 Forensic Science, University for Development Studies
+title: Forensic Science, University for Development Studies
 category: education
+current: true
 ---
-[PLACEHOLDER: add the year or period, and anything else you can confirm.]
+Level 400 Forensic Science student at UDS, Ghana.

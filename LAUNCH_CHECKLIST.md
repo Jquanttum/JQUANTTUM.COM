@@ -4,17 +4,17 @@ The site is deployed and working. It is not launched until the items below are d
 
 ## Content (all placeholders must go)
 
-- [ ] About page written, with confirmed facts only
+- [x] About page written, with confirmed facts only
 - [x] JQ. monogram in place of a portrait
 - [x] Status set from repository evidence for the five featured projects
-- [ ] Pocket Arcade label confirmed; QlassIN details added
+- [x] Pocket Arcade label (Released) and QlassIN (Planned) set
 - [x] Repository links added
 - [ ] Case-study placeholders replaced, or the project page hidden
-- [ ] Milestone dates confirmed (education, FOSSAG-UDS term)
-- [ ] Research entries written and labelled correctly
-- [ ] "Now" block updated
+- [x] Milestone dates confirmed for the leadership roles and Downloader releases (education start date not given)
+- [x] Research entries written and labelled as interests
+- [x] "Now" block updated (2026-12-04)
 - [x] LinkedIn and public email added
-- [ ] Site searched for the text `PLACEHOLDER` and none remain
+- [x] Site searched for the text `PLACEHOLDER` and none remain (only the Journal empty state is left)
 
 ## Technical
 

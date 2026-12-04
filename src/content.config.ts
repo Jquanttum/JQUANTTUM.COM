@@ -36,6 +36,8 @@ const milestones = defineCollection({
     category: z.enum(['education', 'leadership', 'academic', 'professional-development', 'event', 'certification', 'competition', 'project', 'recognition']),
     year: z.number().optional(),
     period: z.string().optional(),
+    start: z.string().optional(), // YYYY-MM, used only for ordering
+    current: z.boolean().default(false),
   }),
 });
 
