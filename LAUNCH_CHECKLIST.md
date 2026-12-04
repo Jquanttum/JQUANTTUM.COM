@@ -10,7 +10,7 @@ The site is deployed and working. It is not launched until the items below are d
 - [x] Pocket Arcade label (Released) and QlassIN (Planned) set
 - [x] Repository links added
 - [ ] Case-study placeholders replaced, or the project page hidden
-- [x] Milestone dates confirmed for the leadership roles and Downloader releases (education start date not given)
+- [x] Milestone dates confirmed for the leadership roles and Downloader releases (education and Course Representative both start January 2024)
 - [x] Research entries written and labelled as interests
 - [x] "Now" block updated (2026-12-04)
 - [x] LinkedIn and public email added
@@ -21,6 +21,7 @@ The site is deployed and working. It is not launched until the items below are d
 - [x] Builds without errors
 - [x] Deployed to https://jerry.quanttum3.workers.dev
 - [x] Automatic deployment from `main` confirmed
+- [x] Content revision and demo links deployed and checked by the owner (2026-12-04)
 - [x] One Lighthouse run on the homepage (2026-12-03, desktop layout shown): Performance 99, Accessibility 100, Best Practices 100, SEO 100
 - [ ] Lighthouse on mobile, and on `/projects` and `/about`
 - [ ] Lighthouse again after real content and images are added
