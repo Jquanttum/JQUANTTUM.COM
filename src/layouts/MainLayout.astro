@@ -9,11 +9,11 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { profile } from '../data/profile';
 interface Props { title?: string; description?: string; jsonLd?: object; ogType?: string }
-const { title = profile.publicName, description = `${profile.tagline} ${profile.intro}`, jsonLd, ogType = 'website' } = Astro.props;
+const { title = profile.publicName, description = `${profile.headline}. ${profile.tagline}`, jsonLd, ogType = 'website' } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const person = {
   '@context': 'https://schema.org', '@type': 'Person',
-  name: profile.publicName, alternateName: profile.alternateName, url: profile.siteUrl,
+  name: profile.publicName, alternateName: profile.alternateName, description: profile.headline, url: profile.siteUrl,
   sameAs: socialLinks.map((l) => l.href).filter((h) => h.startsWith('http')),
 };
 ---
@@ -32,7 +32,7 @@ const person = {
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={new URL('/og-image.png', Astro.site)} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#111210" />
+    <meta name="theme-color" content="#101319" />
     <script type="application/ld+json" set:html={JSON.stringify(person)} />
     {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   </head>

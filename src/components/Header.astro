@@ -5,6 +5,6 @@ import { navigation } from '../data/navigation';
 <header class="mx-auto flex min-h-[72px] max-w-[1280px] flex-wrap items-center justify-between gap-x-8 border-b border-rule px-5 py-2 md:px-16">
   <a href="/" class="py-2 font-display text-2xl">{profile.publicName}</a>
   <nav aria-label="Primary" class="flex flex-wrap gap-x-5 gap-y-0 text-[15px]">
-    {navigation.map((n) => <a href={n.href} class="py-3 hover:text-signal">{n.label}</a>)}
+    {navigation.map((n) => <a href={n.href} class="py-3 hover:text-accent">{n.label}</a>)}
   </nav>
 </header>

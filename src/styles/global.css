@@ -1,20 +1,19 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #111210;
-  --color-graphite: #1b1c19;
-  --color-warm: #e9e7df;
-  --color-ash: #96958d;
-  --color-signal: #c46a43;
-  --color-olive: #777d65;
-  --color-rule: #2c2d29;
+  --color-ink: #101319;
+  --color-graphite: #191f28;
+  --color-warm: #e9edf2;
+  --color-ash: #aab4c3;
+  --color-accent: #65d6c0;
+  --color-rule: #2a3240;
   --font-display: "Instrument Serif", Georgia, serif;
   --font-sans: "IBM Plex Sans", system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, monospace;
 }
 
 html { background: var(--color-ink); color: var(--color-warm); font-family: var(--font-sans); scroll-padding-top: 5rem; }
-a:focus-visible, button:focus-visible { outline: 2px solid var(--color-signal); outline-offset: 3px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
 .label { font-family: var(--font-mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--color-ash); }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 
@@ -22,3 +21,5 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--color-signal); 
 .prose-lite p, .prose-lite li { line-height: 1.7; margin: .5rem 0; max-width: 62ch; }
 .prose-lite ul { list-style: disc; padding-left: 1.25rem; }
 .prose-lite a { text-decoration: underline; }
+.prose-lite img { max-width: 100%; height: auto; border: 1px solid var(--color-rule); margin: 1rem 0; }
+.prose-lite h3 { font-family: var(--font-display); font-size: 1.35rem; margin: 1.5rem 0 .25rem; }

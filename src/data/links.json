@@ -1,7 +1,28 @@
 {
   "links": [
-    { "label": "GitHub", "href": "https://github.com/Jquanttum" },
-    { "label": "LinkedIn", "href": "" },
-    { "label": "Email", "href": "" }
+    {
+      "label": "GitHub",
+      "href": "https://github.com/Jquanttum"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/jerry-dela-328802360"
+    },
+    {
+      "label": "Email",
+      "href": "mailto:jquanttum@gmail.com"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://instagram.com/jquanttum_official"
+    },
+    {
+      "label": "TikTok",
+      "href": "https://tiktok.com/@Jerryquanttum"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://facebook.com/Jquanttum"
+    }
   ]
 }

@@ -25,8 +25,11 @@
               fields: [
                 text('title', 'Title'),
                 text('summary', 'Short summary'),
-                { name: 'status', label: 'Status', widget: 'select', options: ['unverified', 'concept', 'planning', 'active', 'tested', 'complete'] },
+                { name: 'status', label: 'Status', widget: 'select', options: ['unverified', 'concept', 'planned', 'early-development', 'active-development', 'working-prototype', 'core-implementation', 'released', 'archived'] },
+                { name: 'tier', label: 'Where it appears', widget: 'select', options: ['featured', 'secondary'], default: 'secondary' },
+                { name: 'stack', label: 'Technologies', widget: 'list', required: false },
                 text('repo', 'GitHub repository URL', { required: false }),
+                text('demo', 'Live demo URL (GitHub Pages, Vercel, etc.)', { required: false }),
                 { name: 'order', label: 'Order on the site (1 = first)', widget: 'number', value_type: 'int', default: 100 },
                 { name: 'body', label: 'Case study', widget: 'markdown' },
               ],
@@ -69,7 +72,7 @@
               files: [
                 { name: 'about', label: 'About page', file: 'src/content/pages/about.md', fields: [text('title', 'Title'), { name: 'body', label: 'Content', widget: 'markdown' }] },
                 { name: 'profile', label: 'Name, tagline, affiliation', file: 'src/data/profile.json', fields: [
-                  text('publicName', 'Public name'), text('alternateName', 'Also known as'), text('tagline', 'Tagline'),
+                  text('publicName', 'Public name'), text('alternateName', 'Legal name (shown only in the footer and search data)'), text('headline', 'Headline'), text('tagline', 'Tagline'),
                   text('intro', 'Intro sentence'), text('affiliation', 'Affiliation line'), text('siteUrl', 'Site URL'),
                 ] },
                 { name: 'now', label: 'Now (homepage)', file: 'src/data/now.json', fields: [

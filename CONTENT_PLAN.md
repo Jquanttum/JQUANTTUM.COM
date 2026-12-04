@@ -4,22 +4,30 @@ What may be published, what is confirmed, and what is still needed. Everything n
 
 ## Confirmed facts (usable now)
 
-- Public name: Jerry Quanttum (also known as Jerry Dela)
+- Public name: Jerry Quanttum. Legal name Jerry Dela appears only in the footer and structured data
 - Level 400 Forensic Science student, University for Development Studies, Ghana
 - Vice-President of FOSSAG-UDS (the Forensic Science Student Association of Ghana, UDS chapter)
 - GitHub profile: https://github.com/Jquanttum
 - Project names and one-line descriptions as written in the original brief (below). Their maturity is not confirmed.
 
-## Projects
+## Projects (verified against each GitHub repository, 2026-12-04)
 
-| Project | One-line description (from brief) | Status now | Needed |
-|---|---|---|---|
-| Quanttum AI | Offline-first personal AI assistant; Python desktop app with CustomTkinter, SQLite and FTS5 search | unverified | What works today, screenshots, repo link |
-| QATTEND 2.0 | Offline-first university attendance platform with signed rotating QR challenges | unverified | Which parts are built vs planned, repo link |
-| Quanttum Chess | Offline chess for Windows and Android with Stockfish analysis | unverified | Actual development state |
-| ForensiQs | Forensic science educational game planned in Unity 6 | concept | Nothing until work starts |
+| Project | Label | Source of truth |
+|---|---|---|
+| Quanttum AI | Working prototype | Repository README (version 0.6.0) |
+| Quanttum Downloader | Released (Windows 0.4.0, Android 0.2.3, pre-1.0) | README and GitHub Releases |
+| PDF Qonverter | Working prototype | README, which states it is not validated forensic software |
+| InspeQtor | Working prototype | README, with test numbers reported but not re-run |
+| downlinQ | Core implementation | README: phases 1 to 3b done, end-to-end tests not run |
+| PDF2LLM | Early development | README describes a starter |
+| Pocket Arcade | To be verified | README: ten games in one HTML file; not checked |
+| QlassIN | To be verified | Details still needed from the owner |
+| ForensiQs | Concept | No implementation |
+| Q-CHESS | Dropped | Repository holds only a README heading |
 
-Each project page follows the same case-study headings: Problem; Motivation and objectives; Features; Technology and architecture; Evidence; Known limitations; Next steps. Features must be split between working and planned.
+Case-study structure for featured projects: problem and motivation; technical approach; features; testing and validation; known limitations; current state. Forensic and security tools state plainly that findings are leads, not verdicts, and that a hash records a file and does not prove authenticity.
+
+Test counts quoted on the site come from the repositories' READMEs and are labelled as reported, not independently re-run.
 
 ## Page-by-page content needed
 

@@ -6,17 +6,16 @@ The source of truth is `src/styles/global.css` (tokens) and the templates in `sr
 
 | Token | Hex | Use |
 |---|---|---|
-| ink | `#111210` | Page background |
-| graphite | `#1B1C19` | Panels and placeholders |
-| warm | `#E9E7DF` | Primary text |
-| ash | `#96958D` | Secondary text |
-| signal | `#C46A43` | Accent: status labels, hover, focus outline |
-| olive | `#777D65` | Reserved; not used for text |
-| rule | `#2C2D29` | Thin divider lines |
+| ink | `#101319` | Page background |
+| graphite | `#191F28` | Surface: panels and the monogram tile |
+| warm | `#E9EDF2` | Primary text |
+| ash | `#AAB4C3` | Secondary text |
+| accent | `#65D6C0` | Teal accent: status labels, buttons, hover, focus outline |
+| rule | `#2A3240` | Thin divider lines (decorative) |
 
-Measured contrast (WCAG ratios): warm on ink 15.17, ash on ink 6.24, ash on graphite 5.69, signal on ink 4.91. Two combinations fall below 4.5 for small text and must not be used that way: signal on graphite (4.48) and olive on ink (4.39).
+Measured contrast (WCAG ratios): warm on ink 15.82, ash on ink 8.88, ash on graphite 7.91, teal on ink 10.57, teal on graphite 9.41, ink on teal 10.57. All pass AA for normal text. The divider colour is decorative and is not used for text.
 
-Use one accent (signal) per view. Do not add gradients.
+Teal is an accent, not a background colour. Use it sparingly. No gradients.
 
 ## Typography
 
@@ -26,7 +25,7 @@ Use one accent (signal) per view. Do not add gradients.
 | Body | IBM Plex Sans 400, 500 | Reading text |
 | Mono | IBM Plex Mono 400 | Dates, status, labels (`.label` class) |
 
-Fonts are self-hosted. Sizes used: homepage name 56px (mobile) and 84px (desktop); intro 18 to 20px; project titles 28 to 32px; section statements 34 to 44px; `.label` 12px uppercase with 0.06em tracking.
+Fonts are self-hosted. The monogram "JQ." is a small SVG component (`Monogram.astro`) with a teal full stop. Sizes used: homepage name 56px (mobile) and 84px (desktop); intro 18 to 20px; project titles 28 to 32px; section statements 34 to 44px; `.label` 12px uppercase with 0.06em tracking.
 
 ## Layout
 
@@ -49,8 +48,8 @@ Fonts are self-hosted. Sizes used: homepage name 56px (mobile) and 84px (desktop
 
 ## Interaction and accessibility
 
-- Hover: text turns signal. No other motion.
-- Focus: 2px signal outline with 3px offset on links and buttons.
+- Hover: text turns teal. No other motion.
+- Focus: 2px accent (teal) outline with 3px offset on links and buttons.
 - Reduced motion: all animation and transitions disabled.
 - One `h1` per page, semantic landmarks (`header`, `nav`, `main`, `footer`).
 - Touch targets: nav links have 12px vertical padding; footer links 8px.

@@ -24,7 +24,7 @@ Navigation is in `src/data/navigation.ts`: About, Projects, Journal, Milestones,
 
 | Collection | Required fields | Notes |
 |---|---|---|
-| projects | title, summary, status | `status`: unverified, concept, planning, active, tested, complete. Optional `repo`, `order` |
+| projects | title, summary, status | `status`: unverified, concept, planned, early-development, active-development, working-prototype, core-implementation, released, archived. Optional `tier` (featured or secondary), `stack`, `repo`, `demo`, `order`. URLs typed without `https://` are corrected |
 | pages | title | Currently only `about` |
 | milestones | title, category | Optional `year`, `period`. No year shows "Date to be confirmed" |
 | research | title, type, summary | `type`: interest, coursework, proposal, ongoing, completed, publication |

@@ -1,12 +1,13 @@
 ---
 import { getCollection, render } from 'astro:content';
 import MainLayout from '../../layouts/MainLayout.astro';
+import { statusLabel } from '../../data/status';
 export async function getStaticPaths() {
   return (await getCollection('projects')).map((p) => ({ params: { id: p.id }, props: { p } }));
 }
 const { p } = Astro.props;
 const { Content } = await render(p);
-const label = p.data.status === 'unverified' ? 'Status to be verified' : p.data.status[0].toUpperCase() + p.data.status.slice(1);
+const label = statusLabel(p.data.status);
 // Optional: facts from the public GitHub repo at build time. Skipped silently on any failure.
 let gh: { description?: string; language?: string; pushed_at?: string } | null = null;
 const m = p.data.repo?.match(/github\.com\/([^/]+)\/([^/.]+)/);
@@ -19,13 +20,17 @@ if (m) {
 ---
 <MainLayout title={`${p.data.title} | Jerry Quanttum`} description={p.data.summary}>
   <section class="py-12">
-    <p class="label"><a class="hover:text-signal" href="/projects">Projects</a> / {label}</p>
+    <p class="label"><a class="hover:text-accent" href="/projects">Projects</a> / <span class="sr-only">Status: </span>{label}</p>
     <h1 class="mt-4 font-display text-5xl">{p.data.title}</h1>
     <p class="mt-4 max-w-[62ch] text-lg text-ash">{p.data.summary}</p>
-    {p.data.repo && (
-      <p class="label mt-4"><a class="underline hover:text-signal" href={p.data.repo}>Repository</a>
-        {gh?.language && <> · {gh.language}</>}
-        {gh?.pushed_at && <> · Last push {gh.pushed_at.slice(0, 10)}</>}</p>
+    {p.data.stack.length > 0 && <p class="label mt-3">{p.data.stack.join(' · ')}</p>}
+    {(p.data.repo || p.data.demo) && (
+      <p class="label mt-4 flex flex-wrap gap-x-4">
+        {p.data.repo && <a class="underline hover:text-accent py-1" href={p.data.repo}>Repository</a>}
+        {p.data.demo && <a class="underline hover:text-accent py-1" href={p.data.demo}>Live demo</a>}
+        {gh?.language && <span class="py-1">{gh.language}</span>}
+        {gh?.pushed_at && <span class="py-1">Last push {gh.pushed_at.slice(0, 10)}</span>}
+      </p>
     )}
     <div class="prose-lite mt-8 border-t border-rule pt-4"><Content /></div>
   </section>

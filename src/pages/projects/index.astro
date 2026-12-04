@@ -1,22 +1,19 @@
 ---
 import { getCollection } from 'astro:content';
 import MainLayout from '../../layouts/MainLayout.astro';
-const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
-const statusLabel = (s: string) => (s === 'unverified' ? 'Status to be verified' : s[0].toUpperCase() + s.slice(1));
+import ProjectRow from '../../components/ProjectRow.astro';
+const all = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
+const featured = all.filter((p) => p.data.tier === 'featured');
+const other = all.filter((p) => p.data.tier !== 'featured');
 ---
-<MainLayout title="Projects | Jerry Quanttum">
+<MainLayout title="Projects | Jerry Quanttum" description="Software projects in AI, document and image examination, and media tools, each with an honest maturity label.">
   <section class="grid gap-6 py-12 md:grid-cols-[3fr_8fr] md:gap-16">
     <h1 class="label">Projects</h1>
-    <ul>
-      {projects.map((p) => (
-        <li class="grid grid-cols-[1fr_auto] gap-4 border-b border-rule py-4 last:border-0">
-          <div>
-            <h2 class="font-display text-[28px] md:text-[32px]"><a class="hover:text-signal" href={`/projects/${p.id}`}>{p.data.title}</a></h2>
-            <p class="mt-1 text-ash">{p.data.summary}</p>
-          </div>
-          <span class="label text-signal">{statusLabel(p.data.status)}</span>
-        </li>
-      ))}
-    </ul>
+    <div>
+      <p class="max-w-[62ch] text-ash">Each project carries a maturity label based on what its repository shows. Forensic and security tools are prototypes unless stated otherwise, and their findings are leads, not conclusions.</p>
+      <h2 class="label mt-10">Featured</h2>
+      <ul>{featured.map((p) => <ProjectRow p={p} />)}</ul>
+      {other.length > 0 && <><h2 class="label mt-10">Other projects</h2><ul>{other.map((p) => <ProjectRow p={p} />)}</ul></>}
+    </div>
   </section>
 </MainLayout>

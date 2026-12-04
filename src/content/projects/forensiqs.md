@@ -1,34 +1,9 @@
 ---
 title: ForensiQs
-summary: Forensic science educational game planned in Unity 6.
+summary: "A planned forensic investigation game in Unity 6, combining 3D investigation scenes with 2D laboratory experiences."
 status: concept
-order: 4
+tier: secondary
+stack: [Unity 6 (planned)]
+order: 9
 ---
-
-## Problem
-
-[PLACEHOLDER: what problem does this address?]
-
-## Motivation and objectives
-
-[PLACEHOLDER]
-
-## Features
-
-[PLACEHOLDER: list only features that actually work, and say which are planned.]
-
-## Technology and architecture
-
-[PLACEHOLDER]
-
-## Evidence
-
-[PLACEHOLDER: screenshots, repository link, tests.]
-
-## Known limitations
-
-[PLACEHOLDER]
-
-## Next steps
-
-[PLACEHOLDER]
+This is a concept with no implementation yet. The planned topics are crime scene investigation, forensic biology, fingerprint examination, digital forensics, forensic entomology and expert testimony.

@@ -5,14 +5,15 @@ The site is deployed and working. It is not launched until the items below are d
 ## Content (all placeholders must go)
 
 - [ ] About page written, with confirmed facts only
-- [ ] Portrait added with descriptive alt text (replace the placeholder on the homepage)
-- [ ] Status set for each project: Quanttum AI, QATTEND 2.0, Quanttum Chess, ForensiQs
-- [ ] Repository links added for each project that has one
+- [x] JQ. monogram in place of a portrait
+- [x] Status set from repository evidence for the five featured projects
+- [ ] Pocket Arcade label confirmed; QlassIN details added
+- [x] Repository links added
 - [ ] Case-study placeholders replaced, or the project page hidden
 - [ ] Milestone dates confirmed (education, FOSSAG-UDS term)
 - [ ] Research entries written and labelled correctly
 - [ ] "Now" block updated
-- [ ] LinkedIn and public email added (only if approved for public display)
+- [x] LinkedIn and public email added
 - [ ] Site searched for the text `PLACEHOLDER` and none remain
 
 ## Technical

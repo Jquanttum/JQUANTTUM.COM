@@ -12,7 +12,7 @@ const posts = (await getCollection('journal', (p) => !p.data.draft)).sort((a, b)
         {posts.map((p) => (
           <li class="border-b border-rule py-5 last:border-0">
             <p class="label">{p.data.date.toISOString().slice(0, 10)} · {p.data.category}</p>
-            <h2 class="mt-1 font-display text-[28px]"><a class="hover:text-signal" href={`/journal/${p.id}`}>{p.data.title}</a></h2>
+            <h2 class="mt-1 font-display text-[28px]"><a class="hover:text-accent" href={`/journal/${p.id}`}>{p.data.title}</a></h2>
             <p class="mt-1 max-w-[62ch] text-ash">{p.data.description}</p>
           </li>
         ))}

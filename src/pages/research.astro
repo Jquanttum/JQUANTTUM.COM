@@ -13,7 +13,7 @@ const label: Record<string, string> = { interest: 'Interest', coursework: 'Cours
         {items.map((r) => (
           <li class="grid grid-cols-[1fr_auto] gap-4 border-b border-rule py-5 last:border-0">
             <div><h2 class="font-display text-[28px]">{r.data.title}</h2><p class="mt-1 max-w-[62ch] text-ash">{r.data.summary}</p></div>
-            <span class="label text-signal">{label[r.data.type]}</span>
+            <span class="label text-accent">{label[r.data.type]}</span>
           </li>
         ))}
       </ul>

@@ -2,14 +2,23 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
+// Accept "github.com/x/y" typed without a scheme; it is normalised before validation.
+const urlish = z.preprocess(
+  (v) => (typeof v === 'string' && v.trim() !== '' && !/^https?:\/\//i.test(v.trim()) ? `https://${v.trim().replace(/^\/+/, '')}` : v),
+  z.string().url().optional().or(z.literal('')),
+);
+
 const projects = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/projects' }),
   schema: z.object({
     title: z.string(),
     summary: z.string(),
     // Set by hand. GitHub cannot say whether a feature works.
-    status: z.enum(['unverified', 'concept', 'planning', 'active', 'tested', 'complete']),
-    repo: z.string().url().optional().or(z.literal('')),
+    status: z.enum(['unverified', 'concept', 'planned', 'early-development', 'active-development', 'working-prototype', 'core-implementation', 'released', 'archived']),
+    tier: z.enum(['featured', 'secondary']).default('secondary'),
+    stack: z.array(z.string()).default([]),
+    repo: urlish,
+    demo: urlish,
     order: z.number().default(100),
   }),
 });

@@ -15,6 +15,6 @@ const { Content } = await render(entry!);
   </section>
   <section class="grid gap-6 py-12 md:grid-cols-[3fr_8fr] md:gap-16">
     <p class="label">Links</p>
-    <ul class="flex flex-col gap-2">{socialLinks.map((l) => <li><a class="underline hover:text-signal" href={l.href}>{l.label}</a></li>)}</ul>
+    <ul class="flex flex-col gap-2">{socialLinks.map((l) => <li><a class="underline hover:text-accent" href={l.href}>{l.label}</a></li>)}</ul>
   </section>
 </MainLayout>

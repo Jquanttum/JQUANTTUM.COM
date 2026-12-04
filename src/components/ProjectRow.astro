@@ -1,0 +1,12 @@
+---
+import { statusLabel } from '../data/status';
+const { p } = Astro.props;
+---
+<li class="grid grid-cols-[1fr_auto] gap-4 border-b border-rule py-5 last:border-0">
+  <div>
+    <h3 class="font-display text-[28px] md:text-[32px]"><a class="hover:text-accent" href={`/projects/${p.id}`}>{p.data.title}</a></h3>
+    <p class="mt-1 max-w-[62ch] leading-normal text-ash">{p.data.summary}</p>
+    {p.data.stack.length > 0 && <p class="label mt-2">{p.data.stack.join(' · ')}</p>}
+  </div>
+  <span class="label text-accent"><span class="sr-only">Status: </span>{statusLabel(p.data.status)}</span>
+</li>

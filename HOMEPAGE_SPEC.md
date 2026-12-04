@@ -6,15 +6,16 @@ File: `src/pages/index.astro`. This describes the page as built.
 
 1. **Header** (all pages): name link left, six nav links right.
 2. **Identity hero**
-   - Small mono line: "Also known as Jerry Dela"
    - H1: "Jerry Quanttum" (56px mobile, 84px desktop)
-   - Intro: tagline and one sentence ("Technology innovator and forensic science student. I build software, and I study how evidence is made, preserved and read.")
-   - Affiliation line in ash: Level 400 Forensic Science, University for Development Studies; Vice-President, FOSSAG-UDS
-   - Portrait box (placeholder until a photo is supplied), caption "Fig. 1"
-3. **01 / Selected projects**: one row per project, sorted by `order`. Each row: title (links to the project page), summary, status label. Status shows "Status to be verified" until set.
+   - Headline in mono: "Technology Innovator · Software Developer · Forensic Science Student"
+   - Intro paragraph and affiliation line (from `profile.json`)
+   - Actions: "Explore Projects" (primary, teal outline) and "About Me"
+   - JQ. monogram on the right (200px desktop, 96px mobile)
+3. **01 / Featured work**: the featured projects, sorted by `order`, each with technologies and a status label. Each row: title (links to the project page), summary, status label. Status shows "Status to be verified" until set.
 4. **02 / Now**: "Building" and "Learning" from `src/data/now.json` (placeholders until edited).
-5. **03 / Contact**: statement and visible links from `links.json`. Links with an empty URL are hidden.
-6. **Footer**: name, links, QUANTTUM mark.
+5. **03 / About** (affiliation and a link to the About page)
+6. **04 / Contact**: statement and visible links from `links.json`. Links with an empty URL are hidden.
+7. **Footer**: name, links, QUANTTUM mark, and a small "Legal name" line.
 
 ## Layout
 
@@ -40,4 +41,4 @@ The original brief also listed selected milestones, recent writing and research 
 
 ## Placeholders to replace
 
-Portrait; project statuses; Now text; LinkedIn and email links. See `LAUNCH_CHECKLIST.md`.
+Project statuses for Pocket Arcade and QlassIN; Now text; LinkedIn and email links. See `LAUNCH_CHECKLIST.md`.

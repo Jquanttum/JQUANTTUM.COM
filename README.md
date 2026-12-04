@@ -1,6 +1,6 @@
 # JQUANTTUM.COM
 
-Personal website of Jerry Quanttum (also known as Jerry Dela). Static site built with Astro, TypeScript and Tailwind CSS, hosted on Cloudflare Workers.
+Personal website of Jerry Quanttum. Static site built with Astro, TypeScript and Tailwind CSS, hosted on Cloudflare Workers.
 
 - Live address: https://jerry.quanttum3.workers.dev
 - Repository: https://github.com/Jquanttum/JQUANTTUM.COM

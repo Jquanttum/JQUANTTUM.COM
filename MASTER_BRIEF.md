@@ -4,7 +4,7 @@ Summary of the project vision and requirements. The original long brief was the 
 
 ## Purpose
 
-The official personal website of Jerry Quanttum (also known as Jerry Dela). It is a long-term professional record, not a template portfolio. It serves as:
+The official personal website of Jerry Quanttum. It is a long-term professional record, not a template portfolio. It serves as:
 
 1. A professional identity page
 2. A technology project portfolio
@@ -43,7 +43,7 @@ Astro (static), TypeScript, Tailwind CSS v4 with custom tokens, Markdown content
 
 | Topic | Original brief | As built | Reason |
 |---|---|---|---|
-| Public name | Jerry Dela, known as Jerry Quanttum | Jerry Quanttum as masthead; "Also known as Jerry Dela" | Owner's stated professional name |
+| Public name | Jerry Dela, known as Jerry Quanttum | Jerry Quanttum as masthead; legal name only in the footer and structured data | Owner direction, updated 2026-12-04 |
 | FOSSAG-UDS role | not specified | Vice-President | Owner's correction |
 | Repository | `jerry-quanttum-website` | `Jquanttum/JQUANTTUM.COM` | Owner created this repo |
 | Fonts | Google-hosted style | Self-hosted via `@fontsource` | Speed and visitor privacy |
@@ -58,3 +58,14 @@ See `LAUNCH_CHECKLIST.md` for what is done and what is open. Setup and deploymen
 ## Out of scope for now
 
 Custom domain, contact form, analytics, search, extra languages, media section. These are documented as future options in `MAINTENANCE.md`.
+
+## Decisions of 2026-12-04 (owner's direction)
+
+- **Identity:** the public name is Jerry Quanttum. The legal name, Jerry Dela, stays only in the background (footer line and structured data) so the brand leads.
+- **Headline:** "Technology Innovator · Software Developer · Forensic Science Student", used exactly.
+- **Palette:** charcoal and teal: `#101319` background, `#191F28` surface, `#E9EDF2` text, `#AAB4C3` secondary, `#65D6C0` accent. The earlier warm palette with an orange accent is retired.
+- **Portrait:** replaced by the JQ. monogram. No generated portrait.
+- **Projects:** five featured (Quanttum AI, Quanttum Downloader, PDF Qonverter, InspeQtor, downlinQ). Secondary: PDF2LLM, Pocket Arcade, QlassIN (details pending), ForensiQs (concept). QATTEND 2.0 is replaced by QlassIN. Q-CHESS is dropped until its repository has real content.
+- **Maturity labels:** Concept, Planned, Early development, Active development, Working prototype, Core implementation, Released, Archived. "Status to be verified" is shown when a label has not been set.
+- **Admin:** `/admin` keeps saving directly to `main`. Because a bad edit then goes live or breaks the build, the site code tolerates common typos (missing `https://` or `mailto:`).
+- **Contact:** public email jquanttum@gmail.com.
