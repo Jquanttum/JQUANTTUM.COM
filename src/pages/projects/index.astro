@@ -10,7 +10,7 @@ const other = all.filter((p) => p.data.tier !== 'featured');
   <section class="grid gap-6 py-12 md:grid-cols-[3fr_8fr] md:gap-16">
     <h1 class="label">Projects</h1>
     <div>
-      <p class="max-w-[62ch] text-ash">Each project carries a maturity label based on what its repository shows. Forensic and security tools are prototypes unless stated otherwise, and their findings are leads, not conclusions.</p>
+      <p class="max-w-[62ch] text-ash">Software I've built, each labelled with how far it has actually got. My file-examination tools are experimental prototypes, and what they report are leads for further examination, not forensic conclusions.</p>
       <h2 class="label mt-10">Featured</h2>
       <ul>{featured.map((p) => <ProjectRow p={p} />)}</ul>
       {other.length > 0 && <><h2 class="label mt-10">Other projects</h2><ul>{other.map((p) => <ProjectRow p={p} />)}</ul></>}
