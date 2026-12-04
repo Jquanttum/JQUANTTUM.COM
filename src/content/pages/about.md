@@ -13,7 +13,7 @@ Forensic science is my academic field, and it shapes how I build: what a tool ca
 
 ## Leadership at UDS
 
-I am Vice-President of FoSSAG-UDS, the Forensic Science Student Association of Ghana at UDS, a role I have held since April 2026. I was its Organising Secretary from June 2025 to April 2026. I have also been a Course Representative at UDS since January 2023.
+I am Vice-President of FoSSAG-UDS, the Forensic Science Student Association of Ghana at UDS, a role I have held since April 2026. I was its Organising Secretary from June 2025 to April 2026. I am also a Course Representative at UDS.
 
 ## Direction
 
