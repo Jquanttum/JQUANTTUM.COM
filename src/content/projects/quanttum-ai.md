@@ -1,12 +1,19 @@
 ---
 title: Quanttum AI
-summary: "An offline-first personal AI assistant for Windows, built around local memory, file search and permission-controlled actions, with an optional local language model."
+summary: An offline-first personal AI assistant for Windows, built around local memory, file search and permission-controlled actions, with an optional local language model.
 status: working-prototype
-tier: featured
-stack: [Python, CustomTkinter, SQLite FTS5, Ollama, Vosk]
+tier: secondary
+stack:
+  - Python
+  - CustomTkinter
+  - SQLite FTS5
+  - Ollama
+  - Vosk
 repo: https://github.com/Jquanttum/Quanttum-AI
+demo: ''
 order: 1
 ---
+
 ## Problem and motivation
 
 Most assistants depend on the cloud. The design goals stated in the repository are to work offline, keep data on the user's own PC, and only perform actions the user has explicitly allowed.
