@@ -2,7 +2,7 @@
 interface Props { size?: number }
 const { size = 120 } = Astro.props;
 ---
-<svg width={size} height={size} viewBox="0 0 120 120" role="img" aria-label="JQ. monogram" xmlns="http://www.w3.org/2000/svg">
+<svg width={size} height={size} viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
   <rect x="1" y="1" width="118" height="118" fill="var(--color-graphite)" stroke="var(--color-rule)" stroke-width="2" />
   <path d="M1 100 L100 1" stroke="var(--color-rule)" stroke-width="1" />
   <text x="60" y="76" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-size="56" fill="var(--color-warm)">JQ<tspan fill="var(--color-accent)">.</tspan></text>

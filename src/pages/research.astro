@@ -5,9 +5,9 @@ const items = (await getCollection('research')).sort((a, b) => a.data.order - b.
 const label: Record<string, string> = { interest: 'Interest', coursework: 'Coursework', proposal: 'Proposal', ongoing: 'Ongoing', completed: 'Completed', publication: 'Publication' };
 ---
 <MainLayout title="Research | Jerry Quanttum" description="Forensic science interests and academic work.">
-  <section class="grid gap-6 py-12 md:grid-cols-[3fr_8fr] md:gap-16">
-    <h1 class="label">Research</h1>
-    <div>
+  <section class="py-12">
+    <h1 class="font-display text-5xl md:text-6xl">Research</h1>
+    <div class="mt-6">
       <p class="max-w-[62ch] text-ash">Each entry is labelled with what it is: an interest, coursework, a proposal, ongoing or completed work, or a publication.</p>
       <ul class="mt-6">
         {items.map((r) => (

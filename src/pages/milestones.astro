@@ -6,9 +6,9 @@ const cat = (c: string) => c.replace('-', ' ');
 const rendered = await Promise.all(items.map(async (m) => ({ m, C: (await render(m)).Content })));
 ---
 <MainLayout title="Milestones | Jerry Quanttum" description="Verified milestones: education, leadership and projects.">
-  <section class="grid gap-6 py-12 md:grid-cols-[3fr_8fr] md:gap-16">
-    <h1 class="label">Milestones</h1>
-    <div>
+  <section class="py-12">
+    <h1 class="font-display text-5xl md:text-6xl">Milestones</h1>
+    <div class="mt-6">
       <p class="max-w-[62ch] text-ash">Only confirmed entries are listed. Taking part in something is not the same as being selected, qualifying or winning, and each entry says exactly what it is.</p>
       <ul class="mt-6">
         {rendered.map(({ m, C }) => (

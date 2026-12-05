@@ -13,14 +13,14 @@ let gh: { description?: string; language?: string; pushed_at?: string } | null =
 const m = p.data.repo?.match(/github\.com\/([^/]+)\/([^/.]+)/);
 if (m) {
   try {
-    const r = await fetch(`https://api.github.com/repos/${m[1]}/${m[2]}`);
+    const r = await fetch(`https://api.github.com/repos/${m[1]}/${m[2]}`, { signal: AbortSignal.timeout(5000) });
     if (r.ok) gh = await r.json();
   } catch {}
 }
 ---
 <MainLayout title={`${p.data.title} | Jerry Quanttum`} description={p.data.summary}>
   <section class="py-12">
-    <p class="label"><a class="hover:text-accent" href="/projects">Projects</a> / <span class="sr-only">Status: </span>{label}</p>
+    <p class="label"><a class="inline-block py-2 hover:text-accent" href="/projects/">Projects</a> / <span class="sr-only">Status: </span>{label}</p>
     <h1 class="mt-4 font-display text-5xl">{p.data.title}</h1>
     <p class="mt-4 max-w-[62ch] text-lg text-ash">{p.data.summary}</p>
     {p.data.stack.length > 0 && <p class="label mt-3">{p.data.stack.join(' · ')}</p>}

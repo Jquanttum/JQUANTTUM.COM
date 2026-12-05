@@ -7,9 +7,9 @@ const featured = all.filter((p) => p.data.tier === 'featured');
 const other = all.filter((p) => p.data.tier !== 'featured');
 ---
 <MainLayout title="Projects | Jerry Quanttum" description="Software projects in AI, document and image examination, and media tools, each with an honest maturity label.">
-  <section class="grid gap-6 py-12 md:grid-cols-[3fr_8fr] md:gap-16">
-    <h1 class="label">Projects</h1>
-    <div>
+  <section class="py-12">
+    <h1 class="font-display text-5xl md:text-6xl">Projects</h1>
+    <div class="mt-6">
       <p class="max-w-[62ch] text-ash">Software I've built, each labelled with how far it has actually got. My file-examination tools are experimental prototypes, and what they report are leads for further examination, not forensic conclusions.</p>
       <h2 class="label mt-10">Featured</h2>
       <ul>{featured.map((p) => <ProjectRow p={p} />)}</ul>

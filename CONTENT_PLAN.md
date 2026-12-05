@@ -18,7 +18,7 @@ What may be published, what is confirmed, and what is still needed. Everything n
 | Quanttum Downloader | Released (Windows 0.4.0, Android 0.2.3, pre-1.0) | README and GitHub Releases |
 | PDF Qonverter | Working prototype | README, which states it is not validated forensic software |
 | InspeQtor | Working prototype | README, with test numbers reported but not re-run |
-| downlinQ | Core implementation | README: phases 1 to 3b done, end-to-end tests not run |
+| downLinQ | Core implementation | README: phases 1 to 3b done, end-to-end tests not run |
 | PDF2LLM | Early development | README describes a starter |
 | Pocket Arcade | Released | README: ten games in one HTML file; owner reports it essentially complete; live demo on Vercel (loads, games not played by Claude) |
 | QlassIN | Planned | Evolved direction of QATTEND 2.0; architecture and planning stage; no repository |

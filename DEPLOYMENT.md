@@ -34,7 +34,7 @@ Content-only edits made in `/admin` do not need this, but a bad edit (for exampl
 | `/admin` says it cannot retrieve `config.yml` | `load_config_file: false` must be in the config in `src/pages/admin/index.astro`. |
 | `/admin` sign-in is rejected | Token expired, not limited to this repository, or lacks Contents read and write. Create a new fine-grained token. |
 | Saved edit does not appear | Wait for the build to finish and check the Deployments tab. |
-| Build fails after editing a project | Check the `status` is one of: unverified, concept, planning, active, tested, complete. |
+| Build fails after editing a project | Check the `status` is one of: unverified, concept, planned, early-development, active-development, working-prototype, core-implementation, released, archived. |
 | Journal article missing | Its `draft` field is still on. |
 | Wrong address in sitemap or robots | `site` in `astro.config.mjs` is wrong. |
 

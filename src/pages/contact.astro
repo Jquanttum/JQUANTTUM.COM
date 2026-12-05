@@ -9,7 +9,7 @@ import { socialLinks } from '../data/social-links';
       <h1 class="font-display text-[34px] md:text-5xl">Collaboration, research, opportunities.</h1>
       <p class="mt-4 max-w-[62ch] text-ash">The best way to reach me is through one of these.</p>
       <ul class="mt-6 flex flex-col gap-3">
-        {socialLinks.map((l) => <li><a class="underline hover:text-accent" href={l.href}>{l.label}{l.href.startsWith('mailto:') && ` (${l.href.slice(7)})`}</a></li>)}
+        {socialLinks.map((l) => <li><a class="inline-block py-2 underline hover:text-accent" href={l.href}>{l.label}{l.href.startsWith('mailto:') && ` (${l.href.slice(7)})`}</a></li>)}
       </ul>
     </div>
   </section>

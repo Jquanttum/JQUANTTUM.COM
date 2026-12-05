@@ -65,7 +65,7 @@ Custom domain, contact form, analytics, search, extra languages, media section. 
 - **Headline:** "Technology Innovator · Software Developer · Forensic Science Student", used exactly.
 - **Palette:** charcoal and teal: `#101319` background, `#191F28` surface, `#E9EDF2` text, `#AAB4C3` secondary, `#65D6C0` accent. The earlier warm palette with an orange accent is retired.
 - **Portrait:** replaced by the JQ. monogram. No generated portrait.
-- **Projects:** five featured (Quanttum AI, Quanttum Downloader, PDF Qonverter, InspeQtor, downlinQ). Secondary: PDF2LLM, Pocket Arcade, QlassIN (details pending), ForensiQs (concept). QATTEND 2.0 is replaced by QlassIN. Q-CHESS is dropped until its repository has real content.
+- **Projects:** five featured (Quanttum AI, Quanttum Downloader, PDF Qonverter, InspeQtor, downLinQ). Secondary: PDF2LLM, Pocket Arcade, QlassIN (details pending), ForensiQs (concept). QATTEND 2.0 is replaced by QlassIN. Q-CHESS is dropped until its repository has real content.
 - **Maturity labels:** Concept, Planned, Early development, Active development, Working prototype, Core implementation, Released, Archived. "Status to be verified" is shown when a label has not been set.
 - **Admin:** `/admin` keeps saving directly to `main`. Because a bad edit then goes live or breaks the build, the site code tolerates common typos (missing `https://` or `mailto:`).
 - **Contact:** public email jquanttum@gmail.com.

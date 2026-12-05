@@ -14,7 +14,9 @@
 
 html { background: var(--color-ink); color: var(--color-warm); font-family: var(--font-sans); scroll-padding-top: 5rem; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
-.label { font-family: var(--font-mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--color-ash); }
+@layer components {
+  .label { font-family: var(--font-mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--color-ash); }
+}
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 
 .prose-lite h2 { font-family: var(--font-display); font-size: 1.75rem; margin: 2rem 0 .5rem; }

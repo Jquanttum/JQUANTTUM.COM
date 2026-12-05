@@ -4,15 +4,15 @@ import MainLayout from '../../layouts/MainLayout.astro';
 const posts = (await getCollection('journal', (p) => !p.data.draft)).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 ---
 <MainLayout title="Journal | Jerry Quanttum" description="Technical writing, development notes and reflections.">
-  <section class="grid gap-6 py-12 md:grid-cols-[3fr_8fr] md:gap-16">
-    <h1 class="label">Journal</h1>
-    <div>
+  <section class="py-12">
+    <h1 class="font-display text-5xl md:text-6xl">Journal</h1>
+    <div class="mt-6">
       {posts.length === 0 && <p class="text-ash">No articles yet.</p>}
       <ul>
         {posts.map((p) => (
           <li class="border-b border-rule py-5 last:border-0">
             <p class="label">{p.data.date.toISOString().slice(0, 10)} · {p.data.category}</p>
-            <h2 class="mt-1 font-display text-[28px]"><a class="hover:text-accent" href={`/journal/${p.id}`}>{p.data.title}</a></h2>
+            <h2 class="mt-1 font-display text-[28px]"><a class="hover:text-accent" href={`/journal/${p.id}/`}>{p.data.title}</a></h2>
             <p class="mt-1 max-w-[62ch] text-ash">{p.data.description}</p>
           </li>
         ))}

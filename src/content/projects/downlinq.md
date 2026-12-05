@@ -1,10 +1,10 @@
 ---
-title: downlinQ
+title: downLinQ
 summary: "A tool that unwraps complicated document links to the real address, verifies it safely and helps download the file."
 status: core-implementation
 tier: featured
 stack: [TypeScript, React, Vite, Django REST Framework, Python, IndexedDB, PWA]
-repo: https://github.com/Jquanttum/downlinQ
+repo: https://github.com/Jquanttum/downLinQ
 demo: https://downlinq.vercel.app
 order: 5
 ---

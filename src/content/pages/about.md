@@ -5,7 +5,7 @@ I'm Jerry Quanttum, a technology innovator, software developer and Forensic Scie
 
 ## Software and technology
 
-I build software under the Quanttum name. Quanttum AI is an offline-first personal assistant for Windows that keeps its memory and files on the user's own PC. Quanttum Downloader is a media downloader with Windows and Android apps. PDF Qonverter and InspeQtor are offline tools for examining PDF, Office and JPEG files, and downlinQ resolves complicated document links to the real file address. Together they reflect my interest in artificial intelligence, desktop software, document examination and practical engineering. Each project page says how far it has actually got.
+I build software under the Quanttum name. Quanttum AI is an offline-first personal assistant for Windows that keeps its memory and files on the user's own PC. Quanttum Downloader is a media downloader with Windows and Android apps. PDF Qonverter and InspeQtor are offline tools for examining PDF, Office and JPEG files, and downLinQ resolves complicated document links to the real file address. Together they reflect my interest in artificial intelligence, desktop software, document examination and practical engineering. Each project page says how far it has actually got.
 
 ## Forensic science and research
 
