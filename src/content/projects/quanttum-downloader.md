@@ -1,12 +1,19 @@
 ---
 title: Quanttum Downloader
-summary: "A media downloader built on yt-dlp and FFmpeg, with a Windows desktop app, a standalone Android app and a phone remote."
+summary: A media downloader built on yt-dlp and FFmpeg, with a Windows desktop app, a standalone Android app and a phone remote.
 status: released
 tier: featured
-stack: [Python, PySide6, yt-dlp, FFmpeg, Android]
+stack:
+  - Python
+  - PySide6
+  - yt-dlp
+  - FFmpeg
+  - Android
 repo: https://github.com/Jquanttum/QuanttumDownloader
+demo: Jquanttum.github.io/QuanttumDownloader
 order: 2
 ---
+
 ## Problem and motivation
 
 Saving video or audio for offline use is often awkward on the sites that host it. This project aims to be a free, private alternative that works with everything yt-dlp supports.
@@ -15,7 +22,7 @@ Saving video or audio for offline use is often awkward on the sites that host it
 
 The Windows app is written in Python with a PySide6 interface on top of yt-dlp and FFmpeg. A separate native Android app works on its own. A phone remote, a web app served by the Windows program and opened from a QR code, lets other phones control the PC. The README says there are no accounts, no telemetry and no server.
 
-![Quanttum Downloader home screen with a link box, buttons for pasting and analysing, and a status line showing FFmpeg and yt-dlp ready. The screenshot is from version 0.3.0.](/projects/quanttum-downloader-home.webp)
+[![Quanttum Downloader home screen with a link box, buttons for pasting and analysing, and a status line showing FFmpeg and yt-dlp ready. The screenshot is from version 0.3.0.](/projects/quanttum-downloader-home.webp)](https://github.com/Jquanttum/QuanttumDownloader)
 
 ## Features reported in the repository
 
