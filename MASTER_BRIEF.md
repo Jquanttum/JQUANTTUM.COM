@@ -69,3 +69,9 @@ Custom domain, contact form, analytics, search, extra languages, media section. 
 - **Maturity labels:** Concept, Planned, Early development, Active development, Working prototype, Core implementation, Released, Archived. "Status to be verified" is shown when a label has not been set.
 - **Admin:** `/admin` keeps saving directly to `main`. Because a bad edit then goes live or breaks the build, the site code tolerates common typos (missing `https://` or `mailto:`).
 - **Contact:** public email jquanttum@gmail.com.
+
+## Decisions of 2026-12-05 (owner's direction)
+
+- **Quanttum AI is paused** until the owner has more time. It is not the current focus and is not described as active. Its record and maturity label (working prototype) are unchanged, and it is not marked abandoned.
+- **Research:** the blood, urine and oral fluid drug-detection topic is coursework. One topic was removed from the site at the owner's direction. Digital evidence examination and AI in forensic science remain interests.
+- **Google Search Console** ownership verification is complete. The verification file stays untouched.

@@ -1,6 +1,6 @@
 ---
-title: Biological matrices for forensic drug detection
-type: interest
-summary: "Interest in a comparative evaluation of blood, urine and oral fluid as matrices for detecting drugs in forensic work."
+title: Blood, urine and oral fluid for the forensic detection of selected drugs of abuse
+type: coursework
+summary: "Academic coursework: a comparative evaluation of blood, urine and oral fluid as specimens for the forensic detection of selected drugs of abuse."
 order: 1
 ---

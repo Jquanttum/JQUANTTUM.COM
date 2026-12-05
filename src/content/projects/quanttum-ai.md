@@ -44,4 +44,4 @@ The repository includes a unit-test suite and instructions for running it. Resul
 
 ## Current state
 
-Version 0.6.0 according to the README, in active development.
+Version 0.6.0 according to the README. Development is paused for now, until I have more time to work on it. The project and its repository remain as they are.
